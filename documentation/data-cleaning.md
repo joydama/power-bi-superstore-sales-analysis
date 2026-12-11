@@ -42,6 +42,3 @@ Proses pemeriksaan dan persiapan data meliputi:
 ## 5. Conclusion
 
 Proses data cleaning merupakan tahap penting untuk mempersiapkan dataset sebelum dilakukan analisis. Data yang telah diperiksa dan dipersiapkan selanjutnya digunakan untuk membangun dashboard Superstore Sales Analysis.
-Proses data cleaning merupakan tahap penting untuk mempersiapkan dataset sebelum dilakukan analisis. Data yang telah diperiksa dan dipersiapkan selanjutnya digunakan untuk membangun dashboard Superstore Sales Analysis.
-
-*Catatan: Rincian pemeriksaan dan perubahan data perlu disesuaikan dengan proses yang benar-benar dilakukan pada dataset.*
